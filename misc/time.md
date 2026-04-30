@@ -1,0 +1,1 @@
+sudo ntpdate -d \<url\>
